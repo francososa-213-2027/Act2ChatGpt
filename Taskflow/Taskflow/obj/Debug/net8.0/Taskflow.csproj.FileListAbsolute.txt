@@ -1,0 +1,14 @@
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\bin\Debug\net8.0\Taskflow.exe
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\bin\Debug\net8.0\Taskflow.deps.json
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\bin\Debug\net8.0\Taskflow.runtimeconfig.json
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\bin\Debug\net8.0\Taskflow.dll
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\bin\Debug\net8.0\Taskflow.pdb
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\obj\Debug\net8.0\Taskflow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\obj\Debug\net8.0\Taskflow.AssemblyInfoInputs.cache
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\obj\Debug\net8.0\Taskflow.AssemblyInfo.cs
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\obj\Debug\net8.0\Taskflow.csproj.CoreCompileInputs.cache
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\obj\Debug\net8.0\Taskflow.dll
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\obj\Debug\net8.0\refint\Taskflow.dll
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\obj\Debug\net8.0\Taskflow.pdb
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\obj\Debug\net8.0\Taskflow.genruntimeconfig.cache
+C:\Users\Franco\Desktop\Prueba de codigo\Taskflow\Taskflow\obj\Debug\net8.0\ref\Taskflow.dll
